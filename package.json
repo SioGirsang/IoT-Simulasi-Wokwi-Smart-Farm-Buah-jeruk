@@ -1,0 +1,14 @@
+{
+  "name": "iot-tanaman-jeruk",
+  "version": "1.0.0",
+  "description": "IoT Tanaman Buah Jeruk - ESP32 + Node.js + Dashboard",
+  "scripts": {
+    "start": "cd server && node server.js",
+    "dev": "cd server && npx nodemon server.js",
+    "simulate": "cd server && node simulator.js",
+    "install:server": "cd server && npm install",
+    "build:firmware": "cd wokwi && C:\\Users\\anast\\.platformio\\penv\\Scripts\\platformio.exe run"
+  },
+  "author": "Sio Girsang",
+  "license": "MIT"
+}
